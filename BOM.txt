@@ -1,0 +1,22 @@
+Scheda nRF52840: https://s.click.aliexpress.com/e/_c33frMyf
+0.91" Oled Display: https://s.click.aliexpress.com/e/_c4PhDmPl
+4 switch board: https://s.click.aliexpress.com/e/_c4M3F7Wr
+Buzzer: https://s.click.aliexpress.com/e/_c2zHnLAB
+6x6x4,3 switch: https://s.click.aliexpress.com/e/_c33frMyf
+8x8 switch: https://s.click.aliexpress.com/e/_c4a8D1wF
+Led Ring: https://s.click.aliexpress.com/e/_c4PCx4Un
+Joystick: https://s.click.aliexpress.com/e/_c3knd6Xl
+Batteria: https://link.amazon/B09wq8WrY
+
+
+Per installare il supporto alla scheda nRF52840:
+
+
+Vai alle preferenze
+In URL aggiuntivi aggiungi:
+
+https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+
+Vai in strumenti > Schede e seleziona gestore schede.
+cerca per "nRF", e troverai ora il package delle schede Adafruit nRF52.
+Installa 
