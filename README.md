@@ -151,4 +151,11 @@ Nello sketch si possono regolare tra l'altro:
 
 ## Licenza
 
-Rilasciato con licenza **GNU GPL v3**.
+Questo progetto è distribuito con licenza
+**Creative Commons – Attribuzione – Non Commerciale 4.0 Internazionale (CC BY-NC 4.0)**.
+
+Puoi condividerlo e modificarlo liberamente, **citando l’autore**
+(Davide Gatti / [survivalhacking](https://github.com/survivalhacking)) e **senza scopi commerciali**.
+
+🔗 [https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/)
+
